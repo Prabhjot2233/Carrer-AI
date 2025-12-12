@@ -1,0 +1,747 @@
+/* Premium Modern Background with Subtle Animation */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1a1a2e);
+    background-size: 400% 400%;
+    animation: gradientShift 20s ease infinite;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glassmorphism Effect */
+.navbar {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-header {
+    border-radius: 20px 20px 0 0 !important;
+    background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%) !important;
+    border-bottom: 3px solid #00d4ff;
+}
+
+.card-body {
+    color: #1a1a2e;
+}
+
+.card-body h1, .card-body h2, .card-body h3, .card-body h4, .card-body h5, .card-body h6 {
+    color: #1a1a2e;
+}
+
+.card-body p {
+    color: #333;
+}
+
+.card-body .text-muted {
+    color: #6c757d !important;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.features h5 {
+    color: #1a1a2e !important;
+    font-weight: 600;
+}
+
+.features p {
+    color: #6c757d !important;
+}
+
+.features .small {
+    color: #6c757d !important;
+}
+
+.features .feature-box {
+    transition: transform 0.3s ease;
+}
+
+.features .feature-box:hover {
+    transform: scale(1.05);
+}
+
+/* Premium Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+    border: none;
+    padding: 14px 35px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 153, 255, 0.3);
+    letter-spacing: 0.5px;
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+.btn-primary:visited,
+.btn-primary:link,
+.btn-primary:active {
+    color: #ffffff !important;
+}
+
+a.btn-primary {
+    color: #ffffff !important;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(0, 153, 255, 0.5);
+    background: linear-gradient(135deg, #00e1ff 0%, #00aaff 100%);
+    color: #ffffff !important;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #00c9a7 0%, #00b894 100%);
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 201, 167, 0.3);
+    color: #ffffff !important;
+}
+
+.btn-success:visited,
+.btn-success:link,
+.btn-success:active {
+    color: #ffffff !important;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 201, 167, 0.5);
+    background: linear-gradient(135deg, #00dbb8 0%, #00c9a7 100%);
+    color: #ffffff !important;
+}
+
+/* Ensure all button text is visible */
+.btn {
+    color: #ffffff !important;
+}
+
+.btn-sm {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+a.btn:hover,
+button.btn:hover {
+    color: #ffffff !important;
+}    box-shadow: 0 6px 20px rgba(0, 201, 167, 0.5);
+    background: linear-gradient(135deg, #00dbb8 0%, #00c9a7 100%);
+}
+
+/* Premium Job Cards */
+.job-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    border: 2px solid transparent !important;
+    margin-bottom: 20px;
+}
+
+.job-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #00d4ff, #00ffaa);
+    transition: left 0.5s ease, opacity 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+    z-index: 1;
+    opacity: 0;
+    transform: translateX(0);
+}
+
+.job-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), transparent);
+    border-radius: 0 0 0 60px;
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+
+.job-card:hover::before {
+    left: 0;
+    opacity: 1;
+}
+
+.job-card:hover::after {
+    width: 100px;
+    height: 100px;
+    opacity: 1;
+}
+
+.job-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 212, 255, 0.25), 0 0 60px rgba(0, 255, 170, 0.1);
+    border-color: rgba(0, 212, 255, 0.5) !important;
+}
+
+.job-card h5 {
+    color: #1a1a2e !important;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.job-card:hover h5 {
+    color: #0099ff !important;
+}
+
+.job-card p {
+    color: #333 !important;
+}
+
+.job-card .text-muted {
+    color: #6c757d !important;
+}
+
+.job-card strong {
+    color: #1a1a2e;
+}
+
+/* Animated Match Score */
+.match-score {
+    padding: 30px 25px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #1a2332 100%);
+    border-radius: 20px;
+    position: relative;
+    border: 3px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 0 30px rgba(0, 212, 255, 0.1);
+    overflow: hidden;
+}
+
+.match-score::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+    animation: rotate 8s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.match-score .display-4 {
+    font-weight: 700;
+    text-shadow: 0 0 30px currentColor, 0 5px 10px rgba(0, 0, 0, 0.3);
+    animation: pulse 2s infinite;
+    position: relative;
+    z-index: 1;
+}
+
+.match-score p {
+    position: relative;
+    z-index: 1;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Premium Badges */
+.badge {
+    font-size: 0.85rem;
+    padding: 0.6em 1.2em;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.3px;
+    border: 1px solid transparent;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.badge:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+.badge.bg-success {
+    background: linear-gradient(135deg, #00c9a7 0%, #00b894 100%) !important;
+    box-shadow: 0 3px 12px rgba(0, 201, 167, 0.4);
+    border-color: rgba(0, 255, 170, 0.3);
+}
+
+.badge.bg-success:hover {
+    box-shadow: 0 5px 20px rgba(0, 201, 167, 0.6);
+}
+
+.badge.bg-danger {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%) !important;
+    box-shadow: 0 3px 12px rgba(255, 107, 107, 0.4);
+    border-color: rgba(255, 107, 107, 0.3);
+}
+
+.badge.bg-danger:hover {
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.6);
+}
+
+.badge.bg-info {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%) !important;
+    box-shadow: 0 3px 12px rgba(0, 212, 255, 0.4);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+.badge.bg-info:hover {
+    box-shadow: 0 5px 20px rgba(0, 212, 255, 0.6);
+}
+
+.badge.bg-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #545b62 100%) !important;
+    box-shadow: 0 3px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* Match Details Section */
+.match-details {
+    background: linear-gradient(135deg, #16213e 0%, #1a2332 100%);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 15px;
+    animation: slideIn 0.5s ease-out;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    color: #ffffff;
+}
+
+.match-details strong {
+    color: #ffffff;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.match-details p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0.5rem;
+}
+
+.match-details .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.match-details .text-success {
+    color: #00ffaa !important;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Progress Bar for Skills */
+.skill-progress {
+    height: 12px;
+    background: linear-gradient(135deg, rgba(26, 26, 46, 0.5) 0%, rgba(44, 83, 100, 0.3) 100%);
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 12px;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    position: relative;
+}
+
+.skill-progress::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent);
+    border-radius: 15px 15px 0 0;
+}
+
+.skill-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #00d4ff 0%, #00ffaa 100%);
+    border-radius: 15px;
+    animation: progressFill 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.6), inset 0 1px 2px rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes progressFill {
+    from { 
+        width: 0;
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Skill Recommendation Cards */
+.skill-recommendation {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(0, 212, 255, 0.2) !important;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-recommendation::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #00d4ff 0%, #00ffaa 100%);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.skill-recommendation:hover {
+    transform: translateX(5px) translateY(-3px);
+    border-color: rgba(0, 212, 255, 0.5) !important;
+    box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(248, 249, 250, 1) 100%);
+}
+
+.skill-recommendation strong {
+    color: #1a1a2e;
+    font-size: 1.05rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Loading Animation */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.3em;
+}
+
+.loading-dots::after {
+    content: '';
+    animation: dots 1.5s infinite;
+}
+
+@keyframes dots {
+    0%, 20% { content: '.'; }
+    40% { content: '..'; }
+    60%, 100% { content: '...'; }
+}
+
+/* File Upload Styling */
+.form-control:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 212, 255, 0.25);
+    background: rgba(255, 255, 255, 0.98);
+}
+
+.form-control {
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+input[type="file"] {
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .match-score {
+        margin-bottom: 20px;
+    }
+    
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+    
+    body {
+        padding-bottom: 30px;
+    }
+}
+
+/* Tooltip Styling */
+.tooltip-custom {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip-custom:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 12px;
+    background: #333;
+    color: #fff;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-size: 0.875rem;
+    z-index: 1000;
+}
+
+/* Scroll Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Live Jobs Indicator */
+.pulse-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #00ffaa;
+    border-radius: 50%;
+    animation: pulse-ring 1.5s infinite;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #00ffaa;
+}
+
+@keyframes pulse-ring {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 170, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 12px rgba(0, 255, 170, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 170, 0);
+    }
+}
+
+/* Profile Summary Card Enhancement */
+.profile-stat {
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+    color: white;
+    border-radius: 20px;
+    margin: 10px 0;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-stat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.2), transparent);
+    transition: left 0.6s ease;
+}
+
+.profile-stat:hover::before {
+    left: 100%;
+}
+
+.profile-stat:hover {
+    transform: translateY(-10px) scale(1.05);
+    border-color: rgba(0, 212, 255, 0.7);
+    box-shadow: 0 15px 35px rgba(0, 212, 255, 0.5);
+}
+
+.profile-stat .stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00d4ff 0%, #00ffaa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: glow 2s ease-in-out infinite;
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes glow {
+    0%, 100% { filter: brightness(1); }
+    50% { filter: brightness(1.3); }
+}
+
+.profile-stat .stat-label {
+    font-size: 0.9rem;
+    opacity: 0.95;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 500;
+    position: relative;
+    z-index: 1;
+}
+
+/* Text Visibility Fixes */
+.form-label {
+    color: #1a1a2e !important;
+    font-weight: 600;
+}
+
+.form-text {
+    color: #6c757d !important;
+}
+
+.stat-box h3 {
+    font-weight: 700;
+}
+
+.stat-box p {
+    color: #6c757d !important;
+}
+
+.loading-text {
+    color: #1a1a2e !important;
+}
+
+/* Ensure all text is visible on white backgrounds */
+.card-body label,
+.card-body span,
+.card-body div {
+    color: #1a1a2e;
+}
+
+/* Job card description text */
+.job-card .mb-2 {
+    color: #333 !important;
+}
+
+.job-card .mb-1 {
+    color: #333 !important;
+}
+
+/* Company and location text */
+.job-card strong {
+    color: #1a1a2e !important;
+}
+
+/* Salary and job type */
+.job-card .text-muted {
+    color: #6c757d !important;
+}
+
+/* Extra Button Visibility Fixes */
+.job-card a.btn {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%) !important;
+    border: none !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    padding: 10px 25px !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 15px rgba(0, 153, 255, 0.4) !important;
+    transition: all 0.3s ease !important;
+}
+
+.job-card a.btn:hover {
+    background: linear-gradient(135deg, #00e1ff 0%, #00aaff 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(0, 153, 255, 0.6) !important;
+    color: #ffffff !important;
+}
+
+.job-card a.btn:visited {
+    color: #ffffff !important;
+}
+
+.job-card a.btn:active {
+    color: #ffffff !important;
+    transform: translateY(0) !important;
+}

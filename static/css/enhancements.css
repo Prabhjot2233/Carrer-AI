@@ -1,0 +1,368 @@
+/* Additional UI Enhancements */
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+    z-index: 1000;
+    opacity: 0;
+    transform: scale(0) rotate(-180deg);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+}
+
+.scroll-to-top:hover {
+    background: linear-gradient(135deg, #00e1ff 0%, #00aaff 100%);
+    box-shadow: 0 8px 30px rgba(0, 212, 255, 0.6);
+    transform: scale(1.1) translateY(-3px);
+}
+
+.scroll-to-top:active {
+    transform: scale(0.95);
+}
+
+/* Ripple Animation for Buttons */
+@keyframes ripple-animation {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    transform: scale(0);
+    animation: ripple-animation 0.6s ease-out;
+    pointer-events: none;
+}
+
+/* Loading States */
+.loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 3px solid rgba(0, 212, 255, 0.3);
+    border-top-color: #00d4ff;
+    border-radius: 50%;
+    animation: loading-spin 0.6s linear infinite;
+}
+
+@keyframes loading-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Enhanced Job Card Hover Effects */
+.job-card .btn-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.job-card .btn-primary::after {
+    content: '→';
+    position: absolute;
+    right: 20px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.job-card:hover .btn-primary::after {
+    opacity: 1;
+    right: 15px;
+}
+
+/* Skill Badge Glow on Hover */
+.badge.bg-success:hover {
+    animation: badge-glow-green 1.5s ease-in-out infinite;
+}
+
+.badge.bg-danger:hover {
+    animation: badge-glow-red 1.5s ease-in-out infinite;
+}
+
+.badge.bg-info:hover {
+    animation: badge-glow-blue 1.5s ease-in-out infinite;
+}
+
+@keyframes badge-glow-green {
+    0%, 100% { box-shadow: 0 3px 12px rgba(0, 201, 167, 0.4); }
+    50% { box-shadow: 0 5px 25px rgba(0, 255, 170, 0.7); }
+}
+
+@keyframes badge-glow-red {
+    0%, 100% { box-shadow: 0 3px 12px rgba(255, 107, 107, 0.4); }
+    50% { box-shadow: 0 5px 25px rgba(255, 107, 107, 0.7); }
+}
+
+@keyframes badge-glow-blue {
+    0%, 100% { box-shadow: 0 3px 12px rgba(0, 212, 255, 0.4); }
+    50% { box-shadow: 0 5px 25px rgba(0, 212, 255, 0.7); }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background: white !important;
+    }
+    
+    .navbar, .scroll-to-top, .btn, nav {
+        display: none !important;
+    }
+    
+    .card {
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        page-break-inside: avoid;
+    }
+    
+    .job-card {
+        page-break-inside: avoid;
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+        margin-bottom: 20px;
+    }
+    
+    .match-details {
+        background: white !important;
+        color: black !important;
+        border: 1px solid #ddd !important;
+    }
+    
+    .badge {
+        border: 1px solid #333 !important;
+    }
+}
+
+/* Accessibility Improvements */
+*:focus-visible {
+    outline: 3px solid #00d4ff;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+button:focus-visible, 
+a:focus-visible {
+    outline: 3px solid #00ffaa;
+    outline-offset: 3px;
+}
+
+/* Reduced Motion for Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .scroll-to-top {
+        transition: opacity 0.3s ease;
+        transform: none !important;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .card {
+        background: rgba(26, 26, 46, 0.95);
+        color: #ffffff;
+    }
+    
+    .card h5, .card h4, .card strong {
+        color: #ffffff;
+    }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+    .scroll-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 18px;
+    }
+    
+    .profile-stat {
+        padding: 15px;
+        margin: 5px 0;
+    }
+    
+    .profile-stat .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .match-score {
+        padding: 20px 15px;
+    }
+    
+    .job-card {
+        margin-bottom: 15px;
+    }
+    
+    .badge {
+        font-size: 0.75rem;
+        padding: 0.5em 0.9em;
+    }
+}
+
+/* Tablet Optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        max-width: 95%;
+    }
+    
+    .profile-stat .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+/* Performance: GPU Acceleration */
+.job-card,
+.profile-stat,
+.match-score,
+.scroll-to-top,
+.badge,
+.btn {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection styling */
+::selection {
+    background: rgba(0, 212, 255, 0.3);
+    color: #1a1a2e;
+}
+
+::-moz-selection {
+    background: rgba(0, 212, 255, 0.3);
+    color: #1a1a2e;
+}
+
+/* Scrollbar styling for webkit browsers */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(180deg, #0f2027, #2c5364);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00d4ff, #0099ff);
+    border-radius: 6px;
+    border: 2px solid #0f2027;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #00e1ff, #00aaff);
+}
+
+/* Pulse animation for live indicator */
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    background: #00ffaa;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+    animation: pulse-ring 1.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+    box-shadow: 0 0 0 0 rgba(0, 255, 170, 0.7);
+}
+
+@keyframes pulse-ring {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 170, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(0, 255, 170, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 170, 0);
+    }
+}
+
+/* Tooltip enhancement */
+[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 12px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #2c3e50 100%);
+    color: white;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    pointer-events: none;
+}
+
+/* Card hover lift effect enhancement */
+.card:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+/* Fade in animation for page load */
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container > * {
+    animation: fadeInPage 0.6s ease-out;
+}
+
+.container > *:nth-child(1) { animation-delay: 0s; }
+.container > *:nth-child(2) { animation-delay: 0.1s; }
+.container > *:nth-child(3) { animation-delay: 0.2s; }
+.container > *:nth-child(4) { animation-delay: 0.3s; }

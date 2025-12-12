@@ -1,0 +1,505 @@
+/* ========================================
+   COMPREHENSIVE TEXT VISIBILITY FIXES
+   All text colors are carefully chosen for maximum readability
+   ======================================== */
+
+/* DEFAULT TEXT COLORS */
+body {
+    color: #1a1a2e;
+}
+
+/* CARDS - White background */
+.card {
+    background: rgba(255, 255, 255, 0.98) !important;
+}
+
+.card-body {
+    background: rgba(255, 255, 255, 0.98);
+    color: #1a1a2e !important;
+}
+
+.card-body * {
+    color: #1a1a2e;
+}
+
+.card-body h1, 
+.card-body h2, 
+.card-body h3, 
+.card-body h4, 
+.card-body h5, 
+.card-body h6 {
+    color: #1a1a2e !important;
+    font-weight: 600;
+}
+
+.card-body p {
+    color: #333 !important;
+}
+
+.card-body label {
+    color: #1a1a2e !important;
+    font-weight: 600;
+}
+
+.card-body .text-muted {
+    color: #6c757d !important;
+}
+
+.card-body .text-center {
+    color: #1a1a2e;
+}
+
+/* FEATURE BOXES */
+.features h5 {
+    color: #1a1a2e !important;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.features p,
+.features .small {
+    color: #6c757d !important;
+}
+
+/* FORM ELEMENTS */
+.form-label {
+    color: #1a1a2e !important;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-text,
+.form-control {
+    color: #333 !important;
+}
+
+.form-control::placeholder {
+    color: #999 !important;
+}
+
+/* STATS SECTION */
+.stat-box h3 {
+    font-weight: 700;
+}
+
+.stat-box p {
+    color: #6c757d !important;
+}
+
+.text-primary {
+    color: #00d4ff !important;
+}
+
+.text-success {
+    color: #00c9a7 !important;
+}
+
+.text-info {
+    color: #0099ff !important;
+}
+
+/* JOB CARDS */
+.job-card {
+    background: rgba(255, 255, 255, 0.98) !important;
+    color: #1a1a2e !important;
+}
+
+.job-card h5 {
+    color: #1a1a2e !important;
+    font-weight: 700;
+}
+
+.job-card:hover h5 {
+    color: #0099ff !important;
+}
+
+.job-card p {
+    color: #333 !important;
+}
+
+.job-card strong {
+    color: #1a1a2e !important;
+}
+
+.job-card .text-muted {
+    color: #6c757d !important;
+}
+
+.job-card small {
+    color: #6c757d !important;
+}
+
+.job-card .mb-1,
+.job-card .mb-2 {
+    color: #333 !important;
+}
+
+/* MATCH DETAILS - Dark background needs light text */
+.match-details {
+    background: linear-gradient(135deg, #16213e 0%, #1a2332 100%);
+    color: #ffffff !important;
+}
+
+.match-details * {
+    color: #ffffff;
+}
+
+.match-details strong {
+    color: #ffffff !important;
+}
+
+.match-details p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.match-details .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.match-details .text-success {
+    color: #00ffaa !important;
+}
+
+/* MATCH SCORE - Dark background */
+.match-score {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #1a2332 100%);
+    color: #ffffff !important;
+}
+
+.match-score * {
+    color: #ffffff !important;
+}
+
+.match-score .display-4 {
+    color: inherit !important;
+}
+
+.match-score p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* PROFILE STATS - Dark background */
+.profile-stat {
+    background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+    color: white !important;
+}
+
+.profile-stat * {
+    color: white !important;
+}
+
+.profile-stat .stat-label {
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* BUTTONS - Always white text */
+.btn {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.btn-primary,
+a.btn-primary,
+button.btn-primary {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary:visited {
+    color: #ffffff !important;
+}
+
+.btn-success,
+a.btn-success,
+button.btn-success {
+    background: linear-gradient(135deg, #00c9a7 0%, #00b894 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active,
+.btn-success:visited {
+    color: #ffffff !important;
+}
+
+.btn-sm {
+    color: #ffffff !important;
+}
+
+/* JOB CARD BUTTONS - Extra specificity */
+.job-card a.btn,
+.job-card button.btn {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%) !important;
+    font-weight: 600 !important;
+}
+
+.job-card a.btn:hover,
+.job-card a.btn:visited,
+.job-card a.btn:active,
+.job-card a.btn:focus {
+    color: #ffffff !important;
+}
+
+/* BADGES */
+.badge {
+    color: #ffffff !important;
+}
+
+.badge.bg-success {
+    background: linear-gradient(135deg, #00c9a7 0%, #00b894 100%) !important;
+    color: #ffffff !important;
+}
+
+.badge.bg-danger {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%) !important;
+    color: #ffffff !important;
+}
+
+.badge.bg-info {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%) !important;
+    color: #ffffff !important;
+}
+
+.badge.bg-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #545b62 100%) !important;
+    color: #ffffff !important;
+}
+
+.badge.bg-light {
+    background: #f8f9fa !important;
+    color: #1a1a2e !important;
+}
+
+/* NAVBAR - Dark with light text */
+.navbar {
+    color: #ffffff !important;
+}
+
+.navbar * {
+    color: #ffffff;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+}
+
+/* LOADING STATES */
+.loading-text {
+    color: #1a1a2e !important;
+}
+
+.spinner-border {
+    color: #00d4ff !important;
+}
+
+/* LINKS - Make sure they're visible */
+a {
+    color: #0099ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #00d4ff;
+    text-decoration: underline;
+}
+
+/* CARD BODY LINKS */
+.card-body a:not(.btn) {
+    color: #0099ff !important;
+}
+
+.card-body a:not(.btn):hover {
+    color: #00d4ff !important;
+}
+
+/* SKILL RECOMMENDATIONS */
+.skill-recommendation {
+    background: rgba(255, 255, 255, 0.98);
+    color: #1a1a2e !important;
+}
+
+.skill-recommendation strong {
+    color: #1a1a2e !important;
+}
+
+.skill-recommendation small {
+    color: #6c757d !important;
+}
+
+/* ENSURE NO INVISIBLE TEXT */
+* {
+    /* Prevent any accidental transparent or same-color-as-background text */
+}
+
+div, span, p, h1, h2, h3, h4, h5, h6, label, small {
+    /* Ensure minimum contrast */
+}
+
+/* RESPONSIVE TEXT FIXES */
+@media (max-width: 768px) {
+    .card-body h1 {
+        font-size: 1.75rem;
+        color: #1a1a2e !important;
+    }
+    
+    .job-card h5 {
+        font-size: 1.1rem;
+        color: #1a1a2e !important;
+    }
+}
+
+/* Profile Overview Section - All Black Text */
+.card-body .row.mb-3 p {
+    color: #000000 !important;
+}
+
+.card-body .row.mb-3 strong {
+    color: #000000 !important;
+    font-weight: 700;
+}
+
+.card-body .row.mb-3 p strong {
+    color: #000000 !important;
+}
+
+/* Ensure all profile info text is black */
+.card-body p {
+    color: #000000 !important;
+}
+
+.card-body strong {
+    color: #000000 !important;
+}
+
+/* Profile contact information */
+.profile-info p,
+.profile-info strong {
+    color: #000000 !important;
+}
+
+/* Override any conflicting styles */
+.card .card-body p,
+.card .card-body strong,
+.card .card-body span {
+    color: #000000 !important;
+}
+
+/* Match Score Percentage Color Fix */
+.match-score .display-4 {
+    color: #00d4ff !important;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.6) !important;
+    font-weight: 800 !important;
+}
+
+/* High match scores in brighter cyan/mint gradient */
+.match-score .text-success {
+    background: linear-gradient(135deg, #00ffaa, #00d4ff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    text-shadow: none !important;
+}
+
+/* Medium match scores in cyan */
+.match-score .text-primary {
+    color: #00d4ff !important;
+}
+
+/* Lower match scores in lighter cyan */
+.match-score .text-secondary {
+    color: #66e0ff !important;
+}
+
+/* Match Details Headings - White Color */
+.match-details h6,
+.match-details strong {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* Match Details Content - Light Color */
+.match-details p,
+.match-details ul,
+.match-details li {
+    color: #b8c5d6 !important;
+}
+
+/* Skills list text */
+.match-details .text-success,
+.match-details .text-danger {
+    color: #b8c5d6 !important;
+}
+
+/* Experience text */
+.match-details div {
+    color: #b8c5d6 !important;
+}
+
+/* STRONGER MATCH DETAILS FIXES - OVERRIDE EVERYTHING */
+.match-details strong,
+.match-details h6,
+.match-details .col-md-4 > strong {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+.match-details p,
+.match-details p span,
+.match-details .mt-2 {
+    color: #b8c5d6 !important;
+}
+
+/* Override inline styles for experience section */
+.match-details p span[style] {
+    color: #b8c5d6 !important;
+}
+
+/* Badge text should be white */
+.match-details .badge {
+    color: #ffffff !important;
+}
+
+/* Text muted in match details */
+.match-details .text-muted {
+    color: #8899aa !important;
+}
+
+/* Skills lists - all light color */
+.match-details .text-success,
+.match-details .text-danger,
+.match-details div {
+    color: #b8c5d6 !important;
+}
+
+/* FIX HOVER BAR - Ensure it stays within card boundaries */
+.job-card {
+    position: relative;
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+.job-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #00d4ff, #00ffaa);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease, opacity 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+    z-index: 1;
+    opacity: 0;
+}
+
+.job-card:hover::before {
+    transform: translateX(0);
+    opacity: 1;
+}
